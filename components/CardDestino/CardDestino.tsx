@@ -20,6 +20,7 @@ export default function CardDestino({ id, nome, imagem, descricao, pais }: CardD
           width={400}
           height={300}
           className={styles.image}
+          style={{ height: 'auto' }}
         />
         <div className={styles.overlay}>
           <span className={styles.verMais}>Ver Detalhes →</span>

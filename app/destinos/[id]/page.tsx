@@ -32,6 +32,7 @@ export default async function DestinoDetalhePage({ params }: PageProps) {
               width={800}
               height={500}
               className={styles.image}
+              style={{ height: 'auto' }}
               priority
             />
           </div>
